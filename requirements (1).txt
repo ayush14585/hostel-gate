@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pyjwt
+pillow
+python-multipart
+streamlit
+pandas
+requests
+# only if you use PostgreSQL instead of the default SQLite file:
+# psycopg2-binary
