@@ -5,9 +5,7 @@ pyjwt
 pillow
 python-multipart
 numpy
-face_recognition
 streamlit
 pandas
 requests
-# only if you use PostgreSQL instead of the default SQLite file:
-# psycopg2-binary
+
