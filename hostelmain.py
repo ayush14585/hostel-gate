@@ -461,7 +461,7 @@ async def lifespan(app_):
     wipe_face_data(db)
     if not db.query(User).filter_by(role="superadmin").first():
         user = os.getenv("SUPERADMIN_USER", "nehaverma")
-        pw = os.getenv("SUPERADMIN_PASSWORD","NewPass123")
+        pw = os.getenv("SUPERADMIN_PASSWORD","123")
         generated = not pw
         if generated:
             pw = secrets.token_urlsafe(10)
