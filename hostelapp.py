@@ -15,7 +15,7 @@ import pandas as pd
 import requests
 import streamlit as st
 
-API = os.getenv("API_URL", "http://localhost:8000").rstrip("/")
+API = os.getenv("API_URL", "https://hostel-gate.onrender.com").rstrip("/")
 st.set_page_config(page_title="JNV Student Movement System", page_icon="🏫", layout="wide")
 
 
